@@ -1,0 +1,41 @@
+# Instrucciones para iniciar la Pokedex (Entornos de Desarrollo)
+
+Este proyecto consta de un backend (Node.js/Express) y un frontend (React/Vite). Siga estos pasos para ejecutarlo correctamente:
+
+## 1. Requisitos Previos
+*   Tener instalado **Node.js**.
+*   Tener un servidor de base de datos **MySQL** en ejecución.
+
+## 2. Configuración de la Base de Datos (Backend)
+1. Abra una terminal en la carpeta `backend`.
+2. Instale las dependencias:
+   
+   npm install
+
+3. Verifique el archivo `.env` para asegurar que las credenciales de MySQL sean correctas (por defecto: user=root, password=root, port=3306).
+4. Ejecute el script de migración para crear la base de datos y las tablas:
+   
+   node migrate.js
+   
+
+## 3. Iniciar el Servidor (Backend)
+Manteniendo la terminal en la carpeta `backend`, ejecute:
+
+node server.js
+
+El servidor estará escuchando en `http://localhost:3000`.
+
+## 4. Iniciar la Interfaz (Frontend)
+1. Abra una **nueva terminal** en la carpeta `frontend`.
+2. Instale las dependencias:
+   
+   npm install
+   
+3. Inicie el entorno de desarrollo:
+
+   npm run dev
+
+4. Abra el enlace que aparecerá en la consola (`http://localhost:5173`).
+
+---
+**Nota:** Es importante que ambos procesos (backend y frontend) estén funcionando simultáneamente en terminales separadas para que la aplicación pueda realizar consultas a la base de datos.
